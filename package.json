@@ -1,0 +1,8 @@
+{
+"name": "my-jiotv",
+"version": "1.0.0",
+"packageType": "mods",
+"appName": "JioTV Live",
+"websiteURL": "http://192.168.0.17:5350",
+"keys": ["ColorF0Red", "ColorF1Green", "ColorF2Yellow", "ColorF3Blue", "MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "MediaRewind", "MediaFastForward"]
+}
